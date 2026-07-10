@@ -1,11 +1,10 @@
-export const appName = 'My App';
-export const docsRoute = '/docs';
-export const docsImageRoute = '/og/docs';
-export const docsContentRoute = '/llms.mdx/docs';
+export const appName = 'AI Notes'
+export const docsRoute = '/docs'
+export const docsImageRoute = '/ai-notes/og/docs'
+export const docsContentRoute = '/ai-notes/llms.mdx/docs'
 
-// fill this with your actual GitHub info, for example:
 export const gitConfig = {
-  user: 'fuma-nama',
-  repo: 'fumadocs',
+  user: 'kagenokeiyou',
+  repo: 'ai-notes',
   branch: 'main',
-};
+}
