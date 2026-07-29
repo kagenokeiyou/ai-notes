@@ -1,7 +1,5 @@
 'use client'
 import { create } from '@orama/orama'
-import { stopwords } from '@orama/stopwords/mandarin'
-import { createTokenizer } from '@orama/tokenizers/mandarin'
 import { useDocsSearch } from 'fumadocs-core/search/client'
 import { oramaStaticClient } from 'fumadocs-core/search/client/orama-static'
 import {
@@ -19,12 +17,7 @@ import {
 function initOrama() {
   return create({
     schema: { _: 'string' },
-    components: {
-      tokenizer: createTokenizer({
-        language: 'mandarin',
-        stopWords: stopwords,
-      }),
-    },
+    language: 'english',
   })
 }
 
