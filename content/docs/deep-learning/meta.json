@@ -1,5 +1,6 @@
 {
   "root": true,
   "title": "Deep Learning",
-  "icon": "BrainCircuit"
+  "icon": "BrainCircuit",
+  "pages": ["index", "mlp", "cnn"]
 }

@@ -1,3 +1,32 @@
 ---
 title: Linear Regression
 ---
+
+## Introduction
+
+Linear regression is a supervised machine-learning algorithm used to predict a continuous numerical value.
+
+One input feature:
+
+$$
+\hat{y}=wx+b
+$$
+
+Multiple input features:
+
+$$
+\hat{y}=w_1x_1+w_2x_2+\cdots+w_nx_n+b
+$$
+
+- $\hat{y}$: predict value
+- $x_1,x_2,\cdots,x_n$: input features
+- $w_1,w_2,\cdots,w_n$: weights
+- $b$: bias
+
+## Loss Function
+
+$$
+MSE=\frac{1}{n}\sum_{i=1}^n(y_i-\hat{y_i})^2
+$$
+
+## Gradient Descent

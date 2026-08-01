@@ -1,0 +1,29 @@
+---
+title: MLP
+description: Multilayer Perceptron
+---
+
+## Perceptron
+
+$$
+z=w_1x_1+w_2x_2+\cdots+w_nx_n+b
+$$
+
+$$
+\hat{y}=
+\begin{cases}
+1\quad z\geq 0 \\
+0\quad z\lt 0
+\end{cases}
+$$
+
+$$
+w_i\gets w_i+\eta(y-\hat{y})x_i \\
+b\gets b+\eta(y-\hat{y})
+$$
+
+## Multilayer Perceptron
+
+$$
+\mathbf{A}^{(l)}=\sigma(\mathbf{W}^{(l)}\mathbf{A}^{(l-1)}+\mathbf{b}^{(l)})
+$$
